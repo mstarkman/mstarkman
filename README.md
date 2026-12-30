@@ -2,7 +2,7 @@ Hi, I'm Mark.
 
 I'm a hands-on Staff Software Engineer, and I mostly work with Ruby on Rails. I like building tools that other engineers use, and I like owning software long enough to see its positive effect on customers.
 
-I work on a core Rails application that many teams share, and I mentor engineers through code review and early design discussions. I use AI tools like Claude Code to understand code, write new code, triage bugs and improve reviews, and I set up guardrails that keep the code it writes consistent.
+I work on a Rails monolith that is shared by many teams, and I mentor engineers through code review and early design discussions. I use AI tools like Claude Code to understand code, write new code, triage bugs and improve reviews, and I set up guardrails that keep the code it writes consistent.
 
 I recently built [an MCP server and an AI agent in Ruby](https://github.com/mstarkman/spike_agent_mcp) to learn how both work.
 
